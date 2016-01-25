@@ -1,0 +1,12 @@
+BẠN ĐANG MUỐN ĐI **DU HỌC**??? Năm 2016 là một năm tiềm năng cho các học sinh muốn đi du học Philippines Trung tâm dịch vụ tư vấn du học Philippines cho biết Được thành lập từ năm 2003, học viện anh ngữ CIA là một trong những học viện đào tạo tiếng anh hàng đầu tại Cebu, Philippines với chất lượng được rất nhiều các tổ chức có uy tín trong và ngoài nước công nhận như Cục xuất nhập cảnh, Sở giáo dục **du học Philippines**, Cơ quan giáo dục kỹ thuật và phát triển kỹ năng (TESDA).
+Chương trình đào tạo được hệ thống hóa và chuyên môn hóa
+Du học Philippines tại Học viện anh ngữ CIA cung cấp rất nhiều các khóa tiếng anh khác nhau, giúp học viên lựa chọn theo nhu cầu tiếng anh của mình. Trường có các khóa về đào tạo tiếng anh giao tiếp (ESL), khóa luyện thi Ielts, Toiec, .. với chất lượng được IDP chứng nhận.
+5 lý do chọn trường tiếng anh CIA du học Philippines
+Tập hợp những giảng viên ưu tú nhất ngành [**du học tiếng anh tại Philippines**](http://duhoctienganh.com/)
+Học viện anh ngữ CIA không ngừng tuyển chọn và đào tạo giảng viên để đem đến những phương pháp giảng dạy tốt nhất, thích ứng với từng học viên. Hàng tuần, các học viên sẽ có buổi đánh giá chất lượng giảng viên để tìm ra được giảng viên xuất sắc nhất.Để nâng cao trình độ của học viên hoc tieng anh tai Philippines thì giảng viên đào tạo cũng phải thực sự chuyên nghiệp và giàu kinh nghiệm. 
+
+Cơ sở vật chất hiện đại
+Với hơn 40 lớp học lớn cho 10 học viên trở lên và hơn 124 lớp học 1:1 với đầy đủ trang thiết bị hiện đại như tivi, máy chiếu, laptop, … tạo điều kiện thuận lợi nhất cho việc học tập và **du học Philippines**. Ngoài ra, trường còn có hệ thống phòng ký túc xá tiện nghi, bể bơi, phòng ăn hiện đại, phòng tập gym,.. giúp cho học viên sinh hoạt thuận tiện nhất.
+
+Học viên đến từ nhiều quốc gia trên thế giới
+Cung cấp môi trường học **du học Philippines 2016** đa quốc gia là mục tiêu quan trọng mà học viện CIA hướng tới. Các học viên đến từ các quốc gia khác nhau như Nhật Bản, Hàn Quốc, Nga, Trung Quốc, Đài Loan, … giúp cho học viên có cơ hội được trau dồi kỹ năng tiếng anh và giao lưu văn hóa. Ngoài ra các bạn cũng có thể cập nhật thêm nhiều thông tin hay tại trung tâm **[tư vấn du học Mỹ uy tín](http://duhocuytin.edu.vn/du-hoc-my/)** nhất tp hcm nhé!
